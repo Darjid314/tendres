@@ -1,5 +1,26 @@
 {
-  "updated_at": "2026-11-28T20:58:46.920449+00:00",
-  "count": 0,
-  "tenders": []
+  "updated_at": "2026-11-29T02:08:43.009452+00:00",
+  "count": 1,
+  "tenders": [
+    {
+      "source": "Oman Tender Board",
+      "source_name": "Oman Tender Board",
+      "serial": "756",
+      "tender_no": "2026/4859/و ص/م ع خ ص د م-240",
+      "title": "توريد وتركيب تجهيزات وأنظمة .....",
+      "agency": "وزارة الصحة",
+      "governorate": "محافظة الداخلية الولايات",
+      "state": "N/A",
+      "bank_guarantee": "N/A",
+      "fee": "N/A",
+      "sales_start": "'24-11-2026",
+      "sales_end": "'29-11-2026 01:00",
+      "purchase_start": "'13-12-2026 01:00",
+      "purchase_end": "'29-11-2026 01:00",
+      "submission_close": "'04-12-2026 01:00",
+      "bid_open": "'18-12-2026 01:00",
+      "tender_url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102120&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=9366c8490e339cfb6916413f2180df94423fe2652a9007df9583c0c31d970572",
+      "is_new": true
+    }
+  ]
 }
