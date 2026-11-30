@@ -149,7 +149,7 @@ def send_email_alert(new_tenders_list):
     <body>
 
         <h2>
-            Bhai, New Tenders Matched
+            Hey! Al Lak Universal, New Tenders Matched
             Your ICT/ELV Keywords!
         </h2>
 
