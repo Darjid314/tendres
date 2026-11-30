@@ -22,7 +22,7 @@ from urllib.parse import urljoin
 SHEET_NAME = "Oman Tenders"
 
 SENDER_EMAIL = "darjid314@gmail.com"
-RECEIVER_EMAIL = "sales@allakuniversal.com"
+RECEIVER_EMAIL = ["sales@allakuniversal.com", "hassan.m@allakuniversal.com"]
 
 BASE_URL = (
     "https://etendering.tenderboard.gov.om/"
