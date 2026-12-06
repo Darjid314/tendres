@@ -1,5 +1,46 @@
 {
-  "updated_at": "2026-12-06T01:44:56.073956+00:00",
-  "count": 0,
-  "tenders": []
+  "updated_at": "2026-12-06T10:28:46.927931+00:00",
+  "count": 2,
+  "tenders": [
+    {
+      "source": "Oman Tender Board",
+      "source_name": "Oman Tender Board",
+      "serial": "788",
+      "tender_no": "2026/4954/و ص/م ع ص ش ش م-158",
+      "title": "توريد بطاريات لجهاز مراقبة ا.....",
+      "agency": "وزارة الصحة",
+      "governorate": "محافظة شمال الشرقية الولايات",
+      "state": "N/A",
+      "bank_guarantee": "N/A",
+      "fee": "N/A",
+      "sales_start": "'06-12-2026",
+      "sales_end": "'06-12-2026 13:28",
+      "purchase_start": "'07-12-2026 13:28",
+      "purchase_end": "'06-12-2026 13:28",
+      "submission_close": "'07-12-2026 13:28",
+      "bid_open": "'08-12-2026 10:28",
+      "tender_url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102480&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=739ce25590ca82038978b030dcd805b0614a671dc2e20f3be103c83b57055d70",
+      "is_new": true
+    },
+    {
+      "source": "Oman Tender Board",
+      "source_name": "Oman Tender Board",
+      "serial": "789",
+      "tender_no": "2026/171/و ت س/د ش م-143",
+      "title": "انشاء موقع وإدارة صفحات التو.....",
+      "agency": "وزارة التراث والسياحة",
+      "governorate": "محافظة مسقط الولايات",
+      "state": "N/A",
+      "bank_guarantee": "N/A",
+      "fee": "N/A",
+      "sales_start": "'06-12-2026",
+      "sales_end": "'06-12-2026 13:05",
+      "purchase_start": "'09-12-2026 13:05",
+      "purchase_end": "'06-12-2026 13:05",
+      "submission_close": "'09-12-2026 13:05",
+      "bid_open": "'14-12-2026 13:05",
+      "tender_url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102507&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=d5f98b03e5b52ec651ff460f7d894bdf43118867567365d75ff54a8dfc19c311",
+      "is_new": true
+    }
+  ]
 }
