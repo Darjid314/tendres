@@ -1,26 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:01:04.809797+00:00",
-  "count": 1,
-  "tenders": [
-    {
-      "source": "Oman Tender Board",
-      "source_name": "Oman Tender Board",
-      "serial": "825",
-      "tender_no": "2026/827/و ز ث س م/ م ر -62",
-      "title": "صيانة وإصلاح فلج العارض ببلد.....",
-      "agency": "وزارة الثروة الزراعية والسمكية وموارد المياه",
-      "governorate": "محافظة مسقط الولايات",
-      "state": "N/A",
-      "bank_guarantee": "N/A",
-      "fee": "N/A",
-      "sales_start": "'16-12-2026",
-      "sales_end": "'16-12-2026 11:00",
-      "purchase_start": "'05-01-2027 23:00",
-      "purchase_end": "'17-12-2026 08:00",
-      "submission_close": "'07-01-2027 23:00",
-      "bid_open": "'25-01-2027 10:00",
-      "tender_url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=101153&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=4b226a4ebdec9addb59ca46390d358365113c22def21a12d9c5d6c33ad6a2ce7",
-      "is_new": true
-    }
-  ]
+  "updated_at": "2026-12-17T00:10:22.991648+00:00",
+  "count": 0,
+  "tenders": []
 }
