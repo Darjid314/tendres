@@ -1,26 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:30:48.994549+00:00",
-  "count": 1,
-  "tenders": [
-    {
-      "source": "Oman Tender Board",
-      "source_name": "Oman Tender Board",
-      "serial": "832",
-      "tender_no": "2026/58/ب م ع/د أ م-6",
-      "title": "تجديد تراخيص منتجات تريلكس",
-      "agency": "البنك المركزي العماني",
-      "governorate": "محافظة مسقط الولايات",
-      "state": "N/A",
-      "bank_guarantee": "N/A",
-      "fee": "N/A",
-      "sales_start": "'17-12-2026",
-      "sales_end": "'17-12-2026 18:00",
-      "purchase_start": "'23-12-2026 20:00",
-      "purchase_end": "'17-12-2026 22:00",
-      "submission_close": "'24-12-2026 14:00",
-      "bid_open": "'27-12-2026 14:00",
-      "tender_url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=102937&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=71d3f94e7ba5a31ebd3ca1ecd6b4ee242060f07328403c56c5a7a00975b6de4b",
-      "is_new": true
-    }
-  ]
+  "updated_at": "2026-12-17T22:51:54.868648+00:00",
+  "count": 0,
+  "tenders": []
 }
