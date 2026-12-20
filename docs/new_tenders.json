@@ -1,26 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:24:57.072737+00:00",
-  "count": 1,
-  "tenders": [
-    {
-      "source": "Oman Tender Board",
-      "source_name": "Oman Tender Board",
-      "serial": "835",
-      "tender_no": "2026/916/و ت ت/ق م -484- اعادة طرح - 1",
-      "title": "مناقصة تقديم خدمات الصيانة و.....",
-      "agency": "وزارة التعليم",
-      "governorate": "محافظة مسقط الولايات",
-      "state": "N/A",
-      "bank_guarantee": "N/A",
-      "fee": "N/A",
-      "sales_start": "'20-12-2026",
-      "sales_end": "'20-12-2026 14:00",
-      "purchase_start": "'29-12-2026 06:00",
-      "purchase_end": "'20-12-2026 15:00",
-      "submission_close": "'20-12-2026 17:00",
-      "bid_open": "'29-12-2026 08:00",
-      "tender_url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103072&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=5e3452b970c8d976686876a0142c5b58dad357ef6aa9a2f32c09b9c6f1a46852",
-      "is_new": true
-    }
-  ]
+  "updated_at": "2026-12-20T18:28:37.886364+00:00",
+  "count": 0,
+  "tenders": []
 }
