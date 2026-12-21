@@ -1,5 +1,26 @@
 {
-  "updated_at": "2026-12-21T02:12:58.995076+00:00",
-  "count": 0,
-  "tenders": []
+  "updated_at": "2026-12-21T09:01:00.028280+00:00",
+  "count": 1,
+  "tenders": [
+    {
+      "source": "Oman Tender Board",
+      "source_name": "Oman Tender Board",
+      "serial": "836",
+      "tender_no": "2026/169/و م/د م-157",
+      "title": "تجديد خدمة",
+      "agency": "وزارة المالية",
+      "governorate": "محافظة مسقط الولايات",
+      "state": "N/A",
+      "bank_guarantee": "N/A",
+      "fee": "N/A",
+      "sales_start": "'21-12-2026",
+      "sales_end": "'21-12-2026 12:15",
+      "purchase_start": "'27-12-2026 12:15",
+      "purchase_end": "'21-12-2026 12:15",
+      "submission_close": "'26-12-2026 12:15",
+      "bid_open": "'28-12-2026 09:00",
+      "tender_url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103174&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=3b63f3724bbcb63e166c01069b9ec08b7b6d2a5a6b43918d4287307c0e5d1107",
+      "is_new": true
+    }
+  ]
 }
