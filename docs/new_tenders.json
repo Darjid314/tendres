@@ -1,5 +1,26 @@
 {
-  "updated_at": "2026-12-24T03:20:47.863516+00:00",
-  "count": 0,
-  "tenders": []
+  "updated_at": "2026-12-24T11:33:27.344829+00:00",
+  "count": 1,
+  "tenders": [
+    {
+      "source": "Oman Tender Board",
+      "source_name": "Oman Tender Board",
+      "serial": "846",
+      "tender_no": "2026/1010/و ت ت/ق م-537",
+      "title": "توريد و تركيب و تشغيل البنية.....",
+      "agency": "وزارة التعليم",
+      "governorate": "محافظة مسقط الولايات",
+      "state": "N/A",
+      "bank_guarantee": "N/A",
+      "fee": "N/A",
+      "sales_start": "'24-12-2026",
+      "sales_end": "'24-12-2026 10:30",
+      "purchase_start": "'05-01-2027 16:00",
+      "purchase_end": "'24-12-2026 10:30",
+      "submission_close": "'05-01-2027 16:00",
+      "bid_open": "'12-01-2027 10:00",
+      "tender_url": "https://etendering.tenderboard.gov.om/product/nitParameterView?mode=public&tenderNo=103313&PublicUrl=1&CTRL_STRDIRECTION=RTL&encparam=mode,tenderNo,PublicUrl,CTRL_STRDIRECTION,randomno&hashval=b5dd3e44103fdebc93e68d0d20a537aa380ccd0a125e3a4256b44b44754f3090",
+      "is_new": true
+    }
+  ]
 }
