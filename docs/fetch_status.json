@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-27T01:34:23.183258+00:00",
+  "updated_at": "2026-12-27T08:54:48.995353+00:00",
   "sources": {
     "Oman Tender Board": {
       "status": "success",
-      "fetched_at": "2026-12-27T01:33:09.238792+00:00",
+      "fetched_at": "2026-12-27T08:53:30.644331+00:00",
       "message": ""
     },
     "SQU": {
       "status": "success",
-      "fetched_at": "2026-12-27T01:33:12.211485+00:00",
+      "fetched_at": "2026-12-27T08:53:35.012348+00:00",
       "message": ""
     },
     "BEAH": {
       "status": "success",
-      "fetched_at": "2026-12-27T01:33:59.969143+00:00",
+      "fetched_at": "2026-12-27T08:54:24.930487+00:00",
       "message": ""
     },
     "OMANTEL": {
       "status": "success",
-      "fetched_at": "2026-12-27T01:33:59.983415+00:00",
+      "fetched_at": "2026-12-27T08:54:24.948295+00:00",
       "message": ""
     },
     "JAGGAER": {
       "status": "failed",
-      "fetched_at": "2026-12-27T01:34:23.183258+00:00",
+      "fetched_at": "2026-12-27T08:54:48.995353+00:00",
       "message": "Portal access failed: HTTP 401 at https://oo.oma.app.jaggaer.com/esop/guest/go/opportunity/opportunity-list"
     }
   }
