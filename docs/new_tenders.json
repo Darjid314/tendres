@@ -1,5 +1,26 @@
 {
-  "updated_at": "2027-01-01T00:46:40.219092+00:00",
-  "count": 0,
-  "tenders": []
+  "updated_at": "2027-01-01T08:29:25.483095+00:00",
+  "count": 1,
+  "tenders": [
+    {
+      "source": "Oman Tender Board",
+      "source_name": "Oman Tender Board",
+      "serial": "862",
+      "tender_no": "2026/675/و ت أ/د م-246",
+      "title": "إستئجار شاشات ضمن متطلبات عق.....",
+      "agency": "وزارة التنمية الاجتماعية",
+      "governorate": "N/A",
+      "state": "N/A",
+      "bank_guarantee": "N/A",
+      "fee": "N/A",
+      "sales_start": "'15-01-2027",
+      "sales_end": "'20-01-2027",
+      "purchase_start": "'04-01-2027",
+      "purchase_end": "'06-01-2027",
+      "submission_close": "'06-01-2027",
+      "bid_open": "'12-01-2027",
+      "tender_url": "https://etendering.tenderboard.gov.om/product/publicDash?viewFlag=NewTenders&pageNo=1",
+      "is_new": true
+    }
+  ]
 }
